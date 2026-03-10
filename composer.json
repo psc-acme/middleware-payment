@@ -1,0 +1,39 @@
+{
+    "name": "psc-acme/middleware-payment",
+    "description": "Package middleware-payment for psc-acme organization",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\MiddlewarePayment\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.1",
+        "spatie/laravel-permission": "^6.0",
+        "doctrine/doctrine-bundle": "^2.13",
+        "symfony/validator": "^7.0",
+        "symfony/yaml": "^7.0",
+        "league/commonmark": "^2.0"
+    },
+    "require-dev": {
+        "symfony/phpunit-bridge": "^7.0"
+    },
+    "minimum-stability": "stable",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
